@@ -1,0 +1,12 @@
+# ARA 3096 — Storyteller · local-first, no build artifacts
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.swp
+*~
